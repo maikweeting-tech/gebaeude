@@ -1,6 +1,6 @@
 // Offline-Speicher der Gebäude-App: erst aus dem Speicher, im Hintergrund aktualisieren.
 // Unter derselben Adresse liegen weitere Apps (z. B. Treppen-App): nur eigene alte Speicher löschen.
-const CACHE = 'gebaeude-app-v119';
+const CACHE = 'gebaeude-app-v120';
 const DATEIEN = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon.svg'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
